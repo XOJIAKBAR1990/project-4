@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+header{
+    background-color: black;
+    height: 88px;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+.btndiv{
+    width: 125px;
+    height: 56px;
+    border-radius: 10px;
+    background-color: #ffc800;
+    color: black;
+    border: none;
+}
+.ota{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 300px;
+   padding: 10px 10px;
+}
+.sec1{
+    background-image: url("./img/MacBook\ Air\ -\ 2.png");
+    height: 744px;
+}
+.ota1-text h1{
+font-weight: 900;
+font-style: Black;
+font-size: 40px;
+line-height: 100%;
+}
+
+.ota1-text p{
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+margin: 20px 0;
+}
+.sariq{
+    color: #ffc800;
+    margin-top: 20px;
+}
+
+.ota1-text{
+    width: 742px;
+    height: 401px;
+    margin: 20px 40px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+
+    
+}
+
+
+.ota1{
+    display: flex;
+}
+
+img{
+    width: 329px;
+    height: 440px;
+}
+
+.sec2{
+background-color: black;
+}
+
+.btn2{
+width: 176px;
+height: 56px;
+background-color: #ffc800;
+color: gray;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
